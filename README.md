@@ -91,8 +91,6 @@ My goal is to keep learning, improve my technical skills, and build useful proje
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sudoDaniel-404&show_icons=true&theme=tokyonight&hide_border=true" />
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoDaniel-404&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
